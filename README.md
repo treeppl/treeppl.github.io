@@ -26,10 +26,13 @@ to install all dependent packages (including the Docusaurus libraries) and
 
 ```
 $ npm gen-model-docs
+$ npm run gen-reference-docs
+$ npm run gen-changelog
+
 ```
 
-to pull model descriptions from TreePPL repository. 
-This last command can be done each time you want to update model descriptions.
+to pull model descriptions, code documentations, and changelogs from the TreePPL repository (and other repositories if necessary).
+These commands can be performed every time you wish to sync data from their respective repositories.
 
 ### Local Development
 
