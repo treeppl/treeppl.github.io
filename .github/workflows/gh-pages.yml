@@ -37,7 +37,7 @@ jobs:
       - name: Generate reference documentation
         run: "npm run gen-reference-docs"
       - name: Generate changelog
-        run: "npm run changelog"
+        run: "npm run gen-changelog"
       - name: Build with Docusaurus
         run: "npm run build"
       - name: Upload artifact
