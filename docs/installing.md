@@ -27,7 +27,7 @@ if(!require("pak", quietly = TRUE)) {
   install.packages("pak")
   library(pak)
 } else {
- library(pak)
+  library(pak)
 }
 
 pak::pak("treeppl/treepplr")
