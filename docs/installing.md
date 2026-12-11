@@ -23,7 +23,14 @@ We currently support Linux and MacOS only. For Windows users there are two optio
 When you install the R package *treepplr*, TreePPL and everything it requires is also installed. For that, run within R or RStudio:
 
 ```r title="Install treepplr from R or RStudio"
-devtools::install_github("treeppl/treepplr")
+if(!require("pak", quietly = TRUE)) {
+  install.packages("pak")
+  library(pak)
+} else {
+  library(pak)
+}
+
+pak::pak("treeppl/treepplr")
 ```
 
 _treepplr_ converts data to a format readable by TreePPL, reads the TreePPL output, and connects to downstream analyses in model-specific packages, such as the _evolnets_ package for the host repertoire evolution model.
